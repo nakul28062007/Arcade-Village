@@ -1,0 +1,59 @@
+body{
+    background-color: black;
+}
+
+.title-text{
+    color: azure;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.title-text-1{
+    margin:0;
+    padding: 0;
+}
+
+.title-text-2{
+    margin:0;
+    padding: 0;
+}
+
+.camera{
+    width: 960px;
+    height: 540px;
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+}
+
+.map{
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.map-image{
+    width: 960px;
+    height: 540px;
+    image-rendering: pixelated;
+    display: block;
+}
+
+.player{
+    position: absolute;
+    left:300px;
+    top:300px;
+    width: 55px;
+    height: 55px;
+    image-rendering: pixelated;
+}
+
+.game-message{
+    position: absolute;
+    display: none;
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+}
