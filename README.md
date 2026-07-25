@@ -1,6 +1,9 @@
 # Arcade Village
  
 A tiny pixel-art overworld that ties together three standalone JavaScript mini-games (Dice Game, Simon Game, Drum Kit) into one explorable map. Instead of shipping each bootcamp project as an isolated repo, you walk a character around a village and step into a "house" to launch the corresponding game.
+
+## Live Demo
+https://nakul28062007.github.io/Arcade-Village/
  
 ## Status
  
